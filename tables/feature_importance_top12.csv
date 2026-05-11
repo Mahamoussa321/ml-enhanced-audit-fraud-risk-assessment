@@ -1,0 +1,13 @@
+Feature,Importance
+internal_control_weakness,1.059568862520781
+related_party_transactions,0.5592893504216607
+auditor_change,0.46049248480059485
+prior_restatement,0.3582026574712418
+management_turnover,0.3569255176875033
+analyst_dispersion,0.3212039970856319
+operating_cash_flow,0.29863015767932466
+leverage,0.2376326271853081
+discretionary_accruals,0.22931167290358664
+industry_Retail,0.12434921385147261
+stock_volatility,0.11859435827779252
+industry_Services,0.10390542358214877

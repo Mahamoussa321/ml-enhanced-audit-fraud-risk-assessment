@@ -1,0 +1,11 @@
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.ipynb_checkpoints/
+# Keep synthetic demo data and outputs for reproducibility.
+# Add confidential real data folders here if you replace the demo dataset:
+data/raw_confidential/
+data/client_data/

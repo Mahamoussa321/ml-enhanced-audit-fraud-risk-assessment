@@ -1,0 +1,64 @@
+{
+  "n_observations": 3200,
+  "fraud_rate": 0.1803125,
+  "best_model_by_roc_auc": "Logistic regression",
+  "model_performance": [
+    {
+      "Model": "Logistic regression",
+      "ROC_AUC": 0.8796336420591844,
+      "PR_AUC": 0.6909160126187393,
+      "Accuracy": 0.8010416666666667,
+      "Balanced_Accuracy": 0.7907139866765576,
+      "F1": 0.5838779956427015,
+      "Brier": 0.13541899364774082
+    },
+    {
+      "Model": "Random forest",
+      "ROC_AUC": 0.875381010789491,
+      "PR_AUC": 0.6587981546421975,
+      "Accuracy": 0.8385416666666666,
+      "Balanced_Accuracy": 0.779762910298125,
+      "F1": 0.6055979643765903,
+      "Brier": 0.11322929613915403
+    },
+    {
+      "Model": "Gradient boosting",
+      "ROC_AUC": 0.8706950371278949,
+      "PR_AUC": 0.6444204604294865,
+      "Accuracy": 0.8708333333333333,
+      "Balanced_Accuracy": 0.72504792473063,
+      "F1": 0.581081081081081,
+      "Brier": 0.09669867066774014
+    },
+    {
+      "Model": "Neural network",
+      "ROC_AUC": 0.8648632768029614,
+      "PR_AUC": 0.6305579969503673,
+      "Accuracy": 0.8697916666666666,
+      "Balanced_Accuracy": 0.7221577513202253,
+      "F1": 0.576271186440678,
+      "Brier": 0.09798294852438318
+    }
+  ],
+  "figures": [
+    "figure10_confusion_matrix.png",
+    "figure11_governance_lifecycle.png",
+    "figure1_ml_audit_workflow.png",
+    "figure2_data_profile.png",
+    "figure3_correlation_heatmap.png",
+    "figure4_model_performance.png",
+    "figure5_roc_curves.png",
+    "figure6_precision_recall.png",
+    "figure7_calibration.png",
+    "figure8_feature_importance.png",
+    "figure9_risk_decile_lift.png"
+  ],
+  "tables": [
+    "confusion_matrix_best_model.csv",
+    "descriptive_statistics.csv",
+    "feature_importance_top12.csv",
+    "industry_fraud_profile.csv",
+    "model_performance.csv",
+    "risk_decile_lift.csv"
+  ]
+}
